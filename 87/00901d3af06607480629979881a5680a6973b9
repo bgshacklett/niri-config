@@ -1,0 +1,28 @@
+config.kdl
+  s_600d5d458337fe::t_ecd8b801623cf6 322
+  s_7f0f303901fb83::t_cbad67ddcda24a 371-372,395-398,438-439,442-443,447-448,451-452,467-468,473-474
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.23",
+  "base_commit_sha": "8700901d3af06607480629979881a5680a6973b9",
+  "prompts": {},
+  "sessions": {
+    "s_600d5d458337fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b9f4893c-e841-4ee0-973f-ebaf44cc1b87",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Brian G. Shacklett <brian@digital-traffic.net>"
+    },
+    "s_7f0f303901fb83": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "329b5845-90c5-4fcc-9ebf-2c9fe952e3f4",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Brian G. Shacklett <brian@digital-traffic.net>"
+    }
+  }
+}
